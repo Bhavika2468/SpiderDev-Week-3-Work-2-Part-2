@@ -1,0 +1,507 @@
+/* ===============================
+   GOOGLE FONT & RESET
+================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===============================
+   BODY
+================================== */
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background:#080b1d;
+
+}
+
+/* ===============================
+   ANIMATED BACKGROUND
+================================== */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-1;
+
+    background:
+    radial-gradient(circle at 20% 20%,rgba(168,85,247,.28),transparent 35%),
+
+    radial-gradient(circle at 80% 25%,rgba(34,211,238,.25),transparent 35%),
+
+    radial-gradient(circle at 50% 80%,rgba(244,114,182,.18),transparent 35%);
+
+    filter:blur(70px);
+
+    animation:moveBackground 10s infinite alternate ease-in-out;
+
+}
+
+@keyframes moveBackground{
+
+    from{
+
+        transform:translateY(-20px);
+
+    }
+
+    to{
+
+        transform:translateY(20px);
+
+    }
+
+}
+
+/* ===============================
+   MAIN CONTAINER
+================================== */
+
+.container{
+
+    width:480px;
+
+    max-width:92%;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.07);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:
+
+    0 0 40px rgba(168,85,247,.18),
+
+    0 0 60px rgba(34,211,238,.12);
+
+}
+
+/* ===============================
+   HEADING
+================================== */
+
+h1{
+
+    font-size:40px;
+
+    color:#22d3ee;
+
+    text-shadow:
+
+    0 0 15px rgba(34,211,238,.45);
+
+}
+
+.subtitle{
+
+    margin-top:10px;
+
+    color:#cbd5e1;
+
+}
+
+/* ===============================
+   COUNTER BOX
+================================== */
+
+.counter-box{
+
+    margin:35px auto;
+
+    width:220px;
+
+    height:220px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.06);
+
+    border:3px solid rgba(34,211,238,.35);
+
+    box-shadow:
+
+    0 0 35px rgba(34,211,238,.35);
+
+}
+
+#counter{
+
+    font-size:90px;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+/* ===============================
+   POP ANIMATION
+================================== */
+
+.pop{
+
+    animation:pop .3s ease;
+
+}
+
+@keyframes pop{
+
+    0%{
+
+        transform:scale(.8);
+
+    }
+
+    50%{
+
+        transform:scale(1.25);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* ===============================
+   MESSAGE
+================================== */
+
+#message{
+
+    margin-bottom:25px;
+
+    color:#facc15;
+
+    font-weight:600;
+
+    min-height:25px;
+
+}
+
+/* ===============================
+   BUTTONS
+================================== */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:18px;
+
+    margin-bottom:35px;
+
+}
+
+button{
+
+    border:none;
+
+    padding:15px 25px;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:translateY(-5px) scale(1.06);
+
+}
+
+button:active{
+
+    transform:scale(.92);
+
+}
+
+#incrementBtn{
+
+    background:linear-gradient(135deg,#10b981,#22d3ee);
+
+    box-shadow:0 0 18px rgba(16,185,129,.45);
+
+}
+
+#decrementBtn{
+
+    background:linear-gradient(135deg,#ef4444,#f97316);
+
+    box-shadow:0 0 18px rgba(239,68,68,.45);
+
+}
+
+#resetBtn{
+
+    background:linear-gradient(135deg,#3b82f6,#8b5cf6);
+
+    box-shadow:0 0 18px rgba(59,130,246,.45);
+
+}
+
+/* ===============================
+   STATS
+================================== */
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:18px;
+
+    margin-bottom:30px;
+
+}
+
+.card{
+
+    padding:20px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.1);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+
+    0 0 20px rgba(168,85,247,.25);
+
+}
+
+.card h3{
+
+    color:#a78bfa;
+
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    color:white;
+
+    font-size:22px;
+
+}
+
+/* ===============================
+   KEYBOARD
+================================== */
+
+.keyboard{
+
+    margin-bottom:30px;
+
+}
+
+.keyboard h3{
+
+    color:#22d3ee;
+
+    margin-bottom:18px;
+
+}
+
+.keys{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:18px;
+
+}
+
+.key{
+
+    width:90px;
+
+    padding:15px;
+
+    border-radius:16px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.1);
+
+}
+
+.key span{
+
+    display:block;
+
+    font-size:30px;
+
+    color:#f472b6;
+
+    margin-bottom:8px;
+
+}
+
+.key p{
+
+    color:#ddd;
+
+    font-size:14px;
+
+}
+
+/* ===============================
+   FEATURES
+================================== */
+
+.features{
+
+    text-align:left;
+
+    margin-top:10px;
+
+}
+
+.features h3{
+
+    color:#22d3ee;
+
+    margin-bottom:12px;
+
+}
+
+.features ul{
+
+    padding-left:22px;
+
+}
+
+.features li{
+
+    color:#ddd;
+
+    margin:8px 0;
+
+}
+
+/* ===============================
+   COUNTER COLORS
+================================== */
+
+.low{
+
+    color:#22d3ee !important;
+
+}
+
+.medium{
+
+    color:#10b981 !important;
+
+}
+
+.high{
+
+    color:#f472b6 !important;
+
+}
+
+/* ===============================
+   RESPONSIVE
+================================== */
+
+@media(max-width:600px){
+
+.container{
+
+    padding:25px;
+
+}
+
+.counter-box{
+
+    width:180px;
+
+    height:180px;
+
+}
+
+#counter{
+
+    font-size:70px;
+
+}
+
+.buttons{
+
+    flex-direction:column;
+
+}
+
+.stats{
+
+    grid-template-columns:1fr;
+
+}
+
+.keys{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+}

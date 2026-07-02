@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Digital Counter</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Background Glow -->
+    <div class="background"></div>
+
+    <!-- Main Container -->
+
+    <div class="container">
+
+        <h1>🔢 Digital Counter</h1>
+
+        <p class="subtitle">
+            Count smarter. Click faster. 🚀
+        </p>
+
+        <!-- Counter Display -->
+
+        <div class="counter-box">
+
+            <h2 id="counter">
+                0
+            </h2>
+
+        </div>
+
+        <!-- Message -->
+
+        <p id="message">
+            Welcome! Click + to start counting.
+        </p>
+
+        <!-- Buttons -->
+
+        <div class="buttons">
+
+            <button id="decrementBtn">
+                ➖
+            </button>
+
+            <button id="resetBtn">
+                🔄 Reset
+            </button>
+
+            <button id="incrementBtn">
+                ➕
+            </button>
+
+        </div>
+
+        <!-- Statistics -->
+
+        <div class="stats">
+
+            <div class="card">
+
+                <h3>Total Clicks</h3>
+
+                <p id="clicks">
+                    0
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Current Status</h3>
+
+                <p id="status">
+                    Ready ✅
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Keyboard Shortcuts -->
+
+        <div class="keyboard">
+
+            <h3>⌨ Keyboard Shortcuts</h3>
+
+            <div class="keys">
+
+                <div class="key">
+                    <span>+</span>
+                    <p>Increment</p>
+                </div>
+
+                <div class="key">
+                    <span>-</span>
+                    <p>Decrement</p>
+                </div>
+
+                <div class="key">
+                    <span>R</span>
+                    <p>Reset</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Features -->
+
+        <div class="features">
+
+            <h3>✨ Features</h3>
+
+            <ul>
+
+                <li>✔ Increment Counter</li>
+
+                <li>✔ Decrement Counter</li>
+
+                <li>✔ Reset Counter</li>
+
+                <li>✔ Prevent Negative Values</li>
+
+                <li>✔ Keyboard Support</li>
+
+                <li>✔ Auto Save using Local Storage</li>
+
+                <li>✔ Animated Counter</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
